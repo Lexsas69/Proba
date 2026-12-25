@@ -1,5 +1,5 @@
-a = 5
+
 b = 3
 c = 6
-razlika = a-b-c
+razlika = b-c
 print(razlika)
