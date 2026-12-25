@@ -1,4 +1,5 @@
 a = 5
 b = 3
-zbir = a + b
-print(zbir)
+c = 6
+razlika = a-b-c
+print(razlika)
